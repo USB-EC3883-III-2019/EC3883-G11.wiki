@@ -2,7 +2,7 @@
 
 El sistema a implementar consiste en un sistema de adquisición de datos además de una etapa de actuación en la cual se controla el movimiento de un motor de pasos. Este problema puede separarse en diferentes que realicen las tareas fundamentalmente más sencillas como se muestra a continuación.
 
-diagrama de flujo
+![Figura1](https://github.com/USB-EC3883-III-2019/EC3883-G11/blob/master/docs/imagenes/Sist_Adq_img_.png)
 
 La _fuente_ que se muestra en el diagrama se trata de las señales captadas por los sensores que en nuestro caso es la distancia que entre el sensor y un objeto. El sensor de ultrasonido de distancia es un sensor digital y el sensor de infrarrojos de distancia es un sensor analógico, con lo cual se realizará la _adquisición _ de de las señales provenientes de este último por el ADC y la del sensor de ultrasonidos por el analizador digital de _microcontrolador_. Más adelante se discute la necesidad de diseñar un circuito de acondicionamiento para las señales provenientes de los sensores. 
 
