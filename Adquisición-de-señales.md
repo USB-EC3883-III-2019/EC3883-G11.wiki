@@ -36,5 +36,8 @@ Figura 6.
 
 ## Adquisición mediante el ADC y el Analizador Lógico del microncontrolador
 
-Para el sensor de ultrasonidos se utilizará el analizador lógico del microcontrolador
+Para el sensor de ultrasonidos se utilizará el analizador lógico del microcontrolador, el analizador lógico se puede habilitar haciendo uso del Jumper 11 y pueden usarse los pines PTC0 y PTC1, que corresponden a los que se muestran en la figura 7.
 
+![figura 8](https://github.com/USB-EC3883-III-2019/EC3883-G11/blob/master/docs/imagenes/pines1.gif) Figura 8.
+
+El sensor analógico se conecta a uno de los pines PTD que pueden habilitarse como inputs a través de los jumpers. La elección se hace por conveniencia, ya que estos pines se encuentran en el mismo lado del conector de pines. 
