@@ -7,5 +7,5 @@ Como se vio ya, en el firmware se realizará el cálculo de la distancia obtenid
 
 Para enviar esta información se propone usar una trama de 4 bytes, con un header de dos bits Low y cada byte, después del primero, con un bit H de cabecera. A continuación se muestra la estructura de la trama a enviar:
 
-![Figura 1](https://github.com/USB-EC3883-III-2019/EC3883-G11/blob/master/docs/imagenes/Protocolo.png)
+![Figura 1](https://github.com/USB-EC3883-III-2019/EC3883-G11/blob/master/docs/imagenes/Protocolo%20(2).png)
 
