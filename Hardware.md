@@ -5,5 +5,7 @@ El hardware consistirá en los circuitos electrónicos de adquisición de señal
 
 ## Sensores
 ### SHARP GP2Y0A21YK Analógico
-[Figura 1 Sensor Infrarrojo](https://github.com/USB-EC3883-III-2019/EC3883-G11/blob/master/docs/imagenes/GP2Y0A21YK%20_img.jpg)
+![Figura 1 Sensor Infrarrojo](https://github.com/USB-EC3883-III-2019/EC3883-G11/blob/master/docs/imagenes/GP2Y0A21YK%20_img.jpg) Figura 1 Sensor Infrarrojo.
 Este es un sensor infrarrojo que usaremos para medir distancias, su hoja de datos la podemos encontrar en [GP2Y0A21YK](https://www.sparkfun.com/datasheets/Components/GP2Y0A21YK.pdf) 
+### SRF05 Digital
+![](https://github.com/USB-EC3883-III-2019/EC3883-G11/blob/master/docs/imagenes/s320110b.jpg)
