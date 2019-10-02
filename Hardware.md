@@ -1,4 +1,9 @@
 ## Hardware
 
 
-EL hardware consistirá en los circuitos electrónicos de adquisición de señales, propuestos en el apartado [Adquisición de señales](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Adquisici%C3%B3n-de-se%C3%B1ales), la tarjeta de desarrrollo DEMOQE, los sensores , de los cuales se habla en el apartado mencionado, el motor de pasos y su controlador. Se explica el uso que se les dará a continuación.
+El hardware consistirá en los circuitos electrónicos de adquisición de señales, propuestos en el apartado [Adquisición de señales](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Adquisici%C3%B3n-de-se%C3%B1ales), la tarjeta de desarrrollo DEMOQE, los sensores , de los cuales se habla en el apartado mencionado, el motor de pasos y su controlador. Se explica el uso que se les dará a continuación.
+
+## Sensores
+### SHARP GP2Y0A21YK Analógico
+[Figura 1 Sensor Infrarrojo](https://github.com/USB-EC3883-III-2019/EC3883-G11/blob/master/docs/imagenes/GP2Y0A21YK%20_img.jpg)
+Este es un sensor infrarrojo que usaremos para medir distancias, su hoja de datos la podemos encontrar en [GP2Y0A21YK](https://www.sparkfun.com/datasheets/Components/GP2Y0A21YK.pdf) 
