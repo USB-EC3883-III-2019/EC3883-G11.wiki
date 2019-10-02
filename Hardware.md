@@ -15,4 +15,5 @@ Este es un sensor de ultra sonido, su hoja de datos la podemos encontrar en [SR0
 Usaremos la tarjeta de desarrollo DemoQE de freescale, la cual podemos encontrar información en: [DemoQE](http://wikitronica.labc.usb.ve/index.php/Tarjeta_de_Desarrollo_-_DEMOQE128)
 ## Motor a pasos 
 ![](https://github.com/USB-EC3883-III-2019/EC3883-G11/blob/master/docs/imagenes/motor.PNG)Motor Thompson
+
 El motor a pasos a utilizar consta de 42 pasos, dada la antigüedad del mismo no conseguimos la hoja de datos corresponediente al modelo específico, sin embargo Thomson cuenta con un catálogo que tiene uno de características similares: [Catalogo Thomson](https://github.com/USB-EC3883-III-2019/EC3883-G11/blob/master/docs/datasheets/Airpax_Catalog_Idx.pdf)
