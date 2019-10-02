@@ -5,6 +5,9 @@ En este diagrama podemos observar el funcionamiento planteado para el firmware, 
 ## Lectura
 La lectura de los sensores será realizada según la figura 2:
 ![](https://github.com/USB-EC3883-III-2019/EC3883-G11/blob/master/docs/imagenes/Lectura.png) Figura 2 Diagrama de Lectura
+
 Aquí podemos observar como realizaremos la adquisición de las lecturas según los sensores a utilizar. Ya que la distancia máxima que puede medir el ultra sonido, la onda tardará aproximadamente 36ms, en ese tiempo podemos realizar dos mediciones con el sensor infrarrojo promediamos ambas mediciones y siendo más confiable la medida.
+## Filtrado
+Una vez caracterizados los sensores y medidas algunas variables como el tiempo que tarda el motor en dar un step, sabremos el tiempo que tarda en dar un paso, con este dato procederemos a diseñar un filtro para mejorar las mediciones realizadas por ambos sensores.
 
 
