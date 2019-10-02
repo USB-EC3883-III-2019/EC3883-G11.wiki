@@ -4,3 +4,4 @@ Para implementar el software por el cual se visualizará la información se prop
 
 Processing, como hemos constatado en proyectos anteriores, posee una librería Puerto Serial la cual nos permitirá recibir los datos enviados a través del protocolo comunicaciones que, como se menciona en el apartado [Transmisión](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Transmisi%C3%B3n) nos enviará la información proveniente del SONAR, LIDAR y la posición del motor.
 
+![Figura 1](https://github.com/USB-EC3883-III-2019/EC3883-G11/blob/master/docs/imagenes/Diagrama%20GUI.png) Figura 1.
