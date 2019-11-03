@@ -16,34 +16,34 @@ Para obtener un dato de mayor precisión, procedimos a filtrar los datos adquiri
 
 ## Configuración de Componentes
 
-# Bit1
+### Bit1
 Bit para enviar el mensaje Q1 para Mover Motor
 
-# Bit2
+### Bit2
 Bit para enviar el mensaje Q2 para Mover Motor
 
-# Bit3
+### Bit3
 Bit para enviar el mensaje Q3 para Mover Motor
 
-# Bit4
+### Bit4
 Bit para enviar el mensaje Q4 para Mover Motor
 
-# Bit5
+### Bit5
 Bit para comprobar entrada en la medición de LIDAR 1
 
-# Bit6
+### Bit6
 Bit para comprobar entrada en el movimiento de motor
 
-# ADC1
+### ADC1
 Adquisición Analógica transformación a Digital para lectura LIDAR
 
-# PWM1
+### PWM1
 Generación de Trigger para activar el SONAR
 
-# CAP1
+### CAP1
 Conteo de cuanto tiempo dura el Echo del SONAR para calcular la distancia
 
-# ASR
+### ASR
 Comunicación Serial
 
 
