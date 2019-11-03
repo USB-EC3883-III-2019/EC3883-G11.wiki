@@ -51,16 +51,16 @@ Adquisición Analógica transformación a Digital para lectura LIDAR
 * A/D resolution: **12 bits**
 * Conversion time: **43us**
 
-### PWM1
+### PWM1 Pulse Width Modulation
 Generación de Trigger para activar el SONAR
 * PWM or PPG device: **TPM31**
 * Output pin: **PTC1**
-* **Interrupt service/event:** Enabled
+* Interrupt service/event: **Enabled**
 * Period: **30ms**
 * Starting pulse width: **100us**
 * Initial polarity: **high**
 
-### CAP1
+### CAP1 Capture 
 Conteo de cuanto tiempo dura el Echo del SONAR para calcular la distancia
 * Capture device: **TPM21**
 * Capture input pin: **PTB4**
@@ -68,7 +68,7 @@ Conteo de cuanto tiempo dura el Echo del SONAR para calcular la distancia
 * Interrupt service/event: **Enabled**
 * Maximum time of event: **4sec**
 
-### AS1
+### AS1 Asynchro Serial
 Comunicación Serial
 * Interrupt Service/Event: **Enabled**
 * Input buffer size: **4**
@@ -82,4 +82,8 @@ Comunicación Serial
 Interrupción que servirá para cambiar de estado, asegurando que pasó el tiempo de reposo del LIDAR antes de tomar la otra medida.
 * Interrupt period: **30ms**
 
-
+### KB1 Keyboard Interrupt
+* Pins: **1**
+* Pin: **PTA2**
+* Pull resistor: **Pull down or no pull**
+* Interrupt service/event: **Enabled**
