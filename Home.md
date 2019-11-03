@@ -13,4 +13,4 @@ Para implementar el SONAR/LIDAR se usará el sensor de ultrasonido de distancia 
 
 Miguel Ángel Labrador 12-10423 
 
-José Manuel Calderón  13-10059
+José Manuel Calderón  13-10199
