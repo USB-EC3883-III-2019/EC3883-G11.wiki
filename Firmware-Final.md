@@ -18,34 +18,68 @@ Para obtener un dato de mayor precisión, procedimos a filtrar los datos adquiri
 
 ### Bit1
 Bit para enviar el mensaje Q1 para Mover Motor
+* Pin for I/O: **PTA7**
+* Direction: **Input/Output**
 
 ### Bit2
 Bit para enviar el mensaje Q2 para Mover Motor
+* Pin for I/O: **PTA6**
+* Direction: **Input/Output**
 
 ### Bit3
 Bit para enviar el mensaje Q3 para Mover Motor
+* Pin for I/O: **PTA1**
+* Direction: **Input/Output**
 
 ### Bit4
 Bit para enviar el mensaje Q4 para Mover Motor
+* Pin for I/O: **PTA0**
+* Direction: **Input/Output**
 
 ### Bit5
 Bit para comprobar entrada en la medición de LIDAR 1
+* Pin for I/O: **PTC0**
+* Direction: **Input/Output**
 
 ### Bit6
 Bit para comprobar entrada en el movimiento de motor
-
-### ADC1
+* Pin for I/O: **PTD0**
+* Direction: **Input/Output**
+### AD1 Conversión Analógica Digital
 Adquisición Analógica transformación a Digital para lectura LIDAR
+* A/D channel (pin): **PTB3**
+* A/D resolution: **12 bits**
+* Conversion time: **43us**
 
 ### PWM1
 Generación de Trigger para activar el SONAR
+* PWM or PPG device: **TPM31**
+* Output pin: **PTC1**
+* **Interrupt service/event:** Enabled
+* Period: **30ms**
+* Starting pulse width: **100us**
+* Initial polarity: **high**
 
 ### CAP1
 Conteo de cuanto tiempo dura el Echo del SONAR para calcular la distancia
+* Capture device: **TPM21**
+* Capture input pin: **PTB4**
+* Edge: **Both Edges**
+* Interrupt service/event: **Enabled**
+* Maximum time of event: **4sec**
 
-### ASR
+### AS1
 Comunicación Serial
+* Interrupt Service/Event: **Enabled**
+* Input buffer size: **4**
+* Output buffer size: **4**
+* Width: **8bits**
+* RxD: **PTB0**
+* TxD: **PTB1**
+* Baud rate: **115200** (3%)
 
-
+### TI1 Timer Interrupt
+Interrupción que servirá para cambiar de estado, asegurando que pasó el tiempo de reposo del LIDAR antes de tomar la otra medida.
+* Interrupt period: **30ms**
 
 
