@@ -9,8 +9,10 @@ El hardware consistirá en los circuitos electrónicos de adquisición de señal
 
 Este es un sensor infrarrojo que usaremos para medir distancias, su hoja de datos la podemos encontrar en [GP2Y0A21YK](https://www.sparkfun.com/datasheets/Components/GP2Y0A21YK.pdf) 
 
-Para realizar la caracterización de este sensor utilizamos la ecuación
+Para realizar la caracterización de este sensor utilizamos la ecuación:
+
 ![](https://github.com/USB-EC3883-III-2019/EC3883-G11/blob/master/docs/imagenes/CaracterizacionSHARP.PNG)
+
 Donde L es la distancia en cm, y x para nosotros fue el valor leído por el ADC de dicha distancia, tomamos 5 valores de dos distancias para tener una mejor aproximación y el resultado nos dio 
 * **a = 387164.943**
 * **b = -1.30997**
