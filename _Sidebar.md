@@ -3,7 +3,7 @@
 1. [Resumen](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Resumen).
 2. [Adquisición de Señales Final](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Adquisición-de-Señales-Final).
 3. [Hardware Final](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Documentaci%C3%B3n-Hardware). 
-4. [Firmware Final](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Documentaci%C3%B3n-Firmware).
+4. [Firmware Final](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Firmware-Final).
 5. [Software Final](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Documentaci%C3%B3n-Software).
 6. [Resultados](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Resultados).
 7. [Conclusiones](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Conclusiones).
