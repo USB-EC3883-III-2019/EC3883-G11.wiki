@@ -9,6 +9,12 @@ Un LIDAR (Laser Imaging Detection and Ranging) es un dispositivo que permite det
 
 Para implementar el SONAR/LIDAR se usará el sensor de ultrasonido de distancia y el sensor infrarrojo de distancia, respectivamente. Finalmente se quiere incorporar las mejores prestaciones que ofrece cada dispositivo para mejorar la funcionalidades que no se pueden conseguir de cada uno por separado.
 
+## Circuito Cerrado Infrarrojo
+El objetivo de este proyecto es partiendo del anterior, utilizando su hardware, conectar las torres entre ellas a través de comunicación infrarroja para enviar en principio una palabra, que la misma recorra un circuito que se le indicará a la torre maestra, la cuál enviará el primer mensaje.
+
+La interfaz será donde se escribirá el mensaje a enviar, y la que configurará la torre en modo maestro o esclavo.
+Dentro del mensaje se colocará la ruta por cuadrantes que debe recorrer el mismo.
+Una vez iniciado el ciclo de envío del mensaje, éste se irá pasando torre a torre hasta que el mensaje sea recibido por la torre maestra.
 
 
 Miguel Ángel Labrador 12-10423 
