@@ -15,5 +15,12 @@ figura 2.
 
 El capacitor de 0.1uF se usa para disminuir perturbaciones de alimentación y el divisor de tensión se usa para atenuar la señal de output.
 
+### Emisor NTE30047
+
+Figura 3.
+
+El emisor se trata de un diodo emisor infrarrojo, que estará conectado a una configuración amplificador emisor común BJT. Se añade una resistencia de colector para controlar la corriente que circula a través del diodo, se quiere que esta corriente esté máximo a 20% por debajo de la corriente máxima que puede circular por el diodo (150mA). 
+
+En la base del BJT se conectará la salida del microcontrolador por la cual sale la señal PCM con el mensaje a transmitir.
 
 
