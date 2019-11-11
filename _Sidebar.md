@@ -1,4 +1,4 @@
-### Anteproyecto 2
+### Circuito Cerrado Infrarrojo
 1. [Introducción](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Introducci%C3%B3n).
 2. [Descripción del problema](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Divisi%C3%B3n-del-problema_). 
 3. [Comunicación](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Comunicaci%C3%B3n).
