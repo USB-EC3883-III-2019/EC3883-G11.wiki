@@ -1,6 +1,6 @@
 ### Anteproyecto 2
 1. [Introducción](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Introducci%C3%B3n).
-2. [División del problema](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Divisi%C3%B3n-del-problema_). 
+2. [Descripción del problema](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Divisi%C3%B3n-del-problema_). 
 3. [Comunicación](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Comunicaci%C3%B3n).
 4. [Hardware](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Hardware_).
 5. [Firmware](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Firmware_).
