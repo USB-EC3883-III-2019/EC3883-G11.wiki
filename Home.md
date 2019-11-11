@@ -17,6 +17,8 @@ Dentro del mensaje se colocará la ruta por cuadrantes que debe recorrer el mism
 Una vez iniciado el ciclo de envío del mensaje, éste se irá pasando torre a torre hasta que el mensaje sea recibido por la torre maestra.
 
 
+
+
 Miguel Ángel Labrador 12-10423 
 
 José Manuel Calderón  13-10199
