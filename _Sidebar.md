@@ -1,10 +1,9 @@
 ### Anteproyecto Circuito Cerrado Infrarrojo
-1. [Introducción](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Introducci%C3%B3n).
-2. [Descripción del problema](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Divisi%C3%B3n-del-problema_). 
-3. [Comunicación](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Comunicaci%C3%B3n).
-4. [Hardware](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Hardware_).
-5. [Firmware](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Firmware_).
-6. [Software](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Software_).
+1. [Descripción del problema](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Divisi%C3%B3n-del-problema_). 
+2. [Comunicación](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Comunicaci%C3%B3n).
+3. [Hardware](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Hardware_).
+4. [Firmware](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Firmware_).
+5. [Software](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Software_).
 
 ### Documentación Proyecto SOLINDAR 
 
