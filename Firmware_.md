@@ -1,1 +1,7 @@
-dd
+Usando Codewarrior 10.6 crearemos un firmware capaz de hacer lo siguiente:
+### Recibir por serial 
+Esto sería para la comunicación con la interfaz para modificar modo M/S y el mensaje que se quiere enviar.
+### Lectura de infrarrojo
+Esta lectura se realizará para poder recibir el mensaje a transmitir desde otra torre y saber a que cuadrante deberá ser enviado el mensaje a continuación.
+### Calibración
+Una vez recibido el mensaje a enviar, sea por puerto serial o por lectura del sensor infrarrojo, se debe apuntar el emisor de infrarrojo hacia la torre que se enviará a continuación, se debe buscar la 
