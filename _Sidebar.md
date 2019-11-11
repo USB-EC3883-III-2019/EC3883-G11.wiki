@@ -4,8 +4,7 @@
 3. [Comunicación](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Comunicaci%C3%B3n).
 4. [Hardware](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Hardware_).
 5. [Firmware](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Firmware_).
-6. [Propuesta de Transmision](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Transmisi%C3%B3n).
-7. [Software](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Software_).
+6. [Software](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Software_).
 
 ### Documentación Proyecto SOLINDAR 
 
