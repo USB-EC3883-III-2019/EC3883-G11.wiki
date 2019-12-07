@@ -1,3 +1,12 @@
+### Documentación Circuito Cerrado Infrarrojo
+1. [Resumen](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Resumen).
+3. [Hardware](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Documentaci%C3%B3n-Hardware). 
+4. [Firmware](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Firmware-Final).
+5. [Software](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Documentaci%C3%B3n-Software).
+6. [Conclusiones](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Conclusiones).
+
+
+
 ### Anteproyecto Circuito Cerrado Infrarrojo
 1. [Descripción del problema](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Divisi%C3%B3n-del-problema_). 
 2. [Comunicación](https://github.com/USB-EC3883-III-2019/EC3883-G11/wiki/Comunicaci%C3%B3n).
