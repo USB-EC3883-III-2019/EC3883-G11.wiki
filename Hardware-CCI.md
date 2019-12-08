@@ -13,3 +13,7 @@ El circuito emisor se implemento como se muestra en la figura a continuación. L
 
 El receptor tiene un circuito bastante sencillo puesto que es un dispositivo digital. La salida del receptor está en high (5V) si no está recibiendo la señal modulada a 36kHz. Como la salida del receptor es de 5V cuando está en saturación pues se hace un divisor de voltaje con la resistencia de colector conectada al transistor de potencia ubicado en la salida dle receptor, con el fin de bajar esta amplitud a aproximadamente 3V. El circuito queda como se muestra en la figura.
 
+
+Circuito final.
+
+![ds](https://github.com/USB-EC3883-III-2019/EC3883-G11/blob/master/docs/imagenes/circuito%20final.jpg)
