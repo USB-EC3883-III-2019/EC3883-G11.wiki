@@ -10,3 +10,5 @@ En el modo maestro, se introduce el mensaje y las zonas a las cuales debe apunta
 
 En el modo esclavo, una vez que el usuario a definido el modo, el programa espera a que le llegue algún mensaje y lo muestra en pantalla.
 
+![](https://github.com/USB-EC3883-III-2019/EC3883-G11/blob/master/docs/imagenes/imagen%20interfaz.PNG)
+
