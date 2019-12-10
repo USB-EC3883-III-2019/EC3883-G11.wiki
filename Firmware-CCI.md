@@ -13,11 +13,14 @@ Para realizar la modulación de la señal, cumpliendo con los requisitos del rec
 
 Las acciones a tomar serían:
 * Recepción Serial.
+Para saber si estaremos en Master o Slave.
 * Recepción Infrarroja.
+Para leer un mensaje si estamos en modo slave o leer el mensaje una vez finalizado el recorrido en modo Master
 * Lectura de zona a mover.
+Aquí no sólo se lee la zona, también se debe cambiar la zona correspondiente a cero antes de pasar el mensaje a la siguiente torre.
 * Movimiento hasta la zona.
 * Envío por infrarrojo.
-* Esperar a la llegada de un mensaje
+* Esperar a la llegada de un mensaje.
 
 ## Configuraciones de componentes con Processor Expert:
 
